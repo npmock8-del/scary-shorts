@@ -1,0 +1,131 @@
+{
+"total": 45.676041666666656,
+"ev": [
+{
+"scene": "hook",
+"kind": "rest",
+"t": 0
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 0.1,
+"end": 2.2118333333333333,
+"text": "If you find red thread, don't pull it."
+},
+{
+"scene": "who",
+"kind": "say",
+"t": 2.6618333333333335,
+"end": 6.2219999999999995,
+"text": "It's tied to Nan Needle, the seamstress of Harrow Lake."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 6.7219999999999995,
+"end": 9.373416666666666,
+"text": "The night the town froze, families ran."
+},
+{
+"scene": "tie",
+"kind": "say",
+"t": 9.773416666666666,
+"end": 14.381416666666667,
+"text": "So she tied a red thread to every one of them. Nobody would get lost."
+},
+{
+"scene": "pull",
+"kind": "say",
+"t": 14.881416666666667,
+"end": 17.347916666666666,
+"text": "Those threads are still tied. Pull one..."
+},
+{
+"scene": "know",
+"kind": "say",
+"t": 17.897916666666667,
+"end": 19.43725,
+"text": "And she knows where you are."
+},
+{
+"scene": "walk",
+"kind": "say",
+"t": 20.03725,
+"end": 25.138958333333335,
+"text": "She never lifts her feet. She pulls herself along the thread, hand over hand."
+},
+{
+"scene": "door",
+"kind": "say",
+"t": 25.688958333333336,
+"end": 28.086958333333335,
+"text": "So if the thread goes tight by itself..."
+},
+{
+"scene": "door",
+"kind": "say",
+"t": 28.786958333333335,
+"end": 30.501833333333334,
+"text": "She's already in your hallway."
+},
+{
+"scene": "wall",
+"kind": "say",
+"t": 31.151833333333332,
+"end": 33.11633333333333,
+"text": "Now look at the pictures on her wall."
+},
+{
+"scene": "wall",
+"kind": "sfx",
+"t": 33.56633333333333,
+"name": "hit"
+},
+{
+"scene": "wall",
+"kind": "say",
+"t": 33.56633333333333,
+"end": 34.919875,
+"text": "Those aren't pictures."
+},
+{
+"scene": "wall",
+"kind": "say",
+"t": 35.419875,
+"end": 38.90508333333333,
+"text": "They're the families. All together, just like she promised."
+},
+{
+"scene": "empty",
+"kind": "say",
+"t": 39.40508333333333,
+"end": 41.174249999999994,
+"text": "And one frame is still empty."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 41.72424999999999,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 41.72424999999999,
+"end": 44.80604166666666,
+"text": "Like and subscribe. Or tonight, she pulls back."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 44.926041666666656,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "rest",
+"t": 44.926041666666656
+}
+]
+}

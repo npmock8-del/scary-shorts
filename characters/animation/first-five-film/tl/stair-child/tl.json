@@ -1,0 +1,160 @@
+{
+"total": 49.87558333333334,
+"ev": [
+{
+"scene": "hook",
+"kind": "rest",
+"t": 0
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 0.12,
+"end": 1.7502499999999999,
+"text": "Don't count your stairs tonight."
+},
+{
+"scene": "who",
+"kind": "say",
+"t": 2.20025,
+"end": 2.8459583333333334,
+"text": "One."
+},
+{
+"scene": "who",
+"kind": "say",
+"t": 3.1959583333333335,
+"end": 6.848416666666667,
+"text": "The Stair Child. He never lost a game of hide and seek."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 7.298416666666667,
+"end": 7.9255,
+"text": "Two."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 8.2255,
+"end": 13.531375,
+"text": "He lived in Harrow Lake. The night it froze, he was hiding at the top of the stairs."
+},
+{
+"scene": "wait",
+"kind": "say",
+"t": 13.931375000000001,
+"end": 14.666291666666668,
+"text": "Three."
+},
+{
+"scene": "wait",
+"kind": "say",
+"t": 15.016291666666667,
+"end": 15.725750000000001,
+"text": "Four."
+},
+{
+"scene": "wait",
+"kind": "say",
+"t": 16.025750000000002,
+"end": 20.425541666666668,
+"text": "He was waiting for someone to count to ten. The cold got there first."
+},
+{
+"scene": "crawl",
+"kind": "say",
+"t": 21.125541666666667,
+"end": 21.873041666666666,
+"text": "Five."
+},
+{
+"scene": "crawl",
+"kind": "say",
+"t": 22.173041666666666,
+"end": 26.503708333333332,
+"text": "So he's still playing. And he only moves, when he hears the next number."
+},
+{
+"scene": "crawl",
+"kind": "say",
+"t": 26.90370833333333,
+"end": 27.614541666666664,
+"text": "Six."
+},
+{
+"scene": "crawl",
+"kind": "say",
+"t": 27.914541666666665,
+"end": 30.187375,
+"text": "Hands first. Then the rest of him."
+},
+{
+"scene": "home",
+"kind": "say",
+"t": 30.787375,
+"end": 31.5395,
+"text": "Seven."
+},
+{
+"scene": "home",
+"kind": "say",
+"t": 31.8395,
+"end": 36.991625,
+"text": "Every night, your stairs grow one more step. So there's always one left to count."
+},
+{
+"scene": "reveal",
+"kind": "say",
+"t": 37.591625,
+"end": 38.23916666666667,
+"text": "Eight."
+},
+{
+"scene": "reveal",
+"kind": "say",
+"t": 38.68916666666667,
+"end": 41.75208333333334,
+"text": "Did you notice? I've been counting this whole time."
+},
+{
+"scene": "reveal",
+"kind": "say",
+"t": 42.25208333333334,
+"end": 43.39595833333334,
+"text": "And so have you."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 44.09595833333334,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 44.09595833333334,
+"end": 44.82045833333334,
+"text": "Nine."
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 45.42045833333334,
+"end": 48.92558333333334,
+"text": "Like and subscribe. Or tonight, he hears you say ten."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 49.07558333333334,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "rest",
+"t": 49.07558333333334
+}
+]
+}

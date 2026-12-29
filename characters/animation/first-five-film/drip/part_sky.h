@@ -1,0 +1,3 @@
+static V sky(V d){V M=nrm(U.mv);float m=mx(dot(d,M),0);V c=mixv(v(.040f,.062f,.105f),v(.008f,.013f,.032f),ss(-.02f,.6f,d.y));float cl_=fbm(v(d.x*3.5f/(d.y+.4f)+U.time*.02f,d.y*5,7),4);c=add(c,mul(v(.10f,.15f,.22f),U.moonvis*(powf(m,14)*.5f+powf(m,110)*1.1f)*(.5f+cl_)));c=add(c,mul(v(.05f,.065f,.095f),U.moonvis*cl_*cl_*(.3f+.7f*m*m)*ss(-.02f,.2f,d.y)));c=add(c,mul(v(1.1f,1.2f,1.3f),U.moonvis*ss(.9986f,.9989f,m)*(.55f+.6f*noise(mul(d,45)))*(1.15f-cl_)));
+ return c;}
+INL float airlight(V ro,V rd,float T,V P){V q=sub(ro,P);float b=dot(q,rd),h=sqrtf(mx(dot(q,q)-b*b,1e-4f)+.006f);return (atanf((T+b)/h)-atanf(b/h))/h;}

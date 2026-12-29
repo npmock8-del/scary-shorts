@@ -1,0 +1,126 @@
+{
+"total": 46.26783333333334,
+"ev": [
+{
+"scene": "hook",
+"kind": "rest",
+"t": 0
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 0.12,
+"end": 1.6415416666666665,
+"text": "Don't knock on his helmet."
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 1.8615416666666664,
+"end": 3.7770416666666664,
+"text": "Something inside knocks back."
+},
+{
+"scene": "who",
+"kind": "say",
+"t": 4.377041666666666,
+"end": 8.189416666666666,
+"text": "This is Captain Drip. A diving suit, looking for a diver."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 8.539416666666666,
+"end": 13.991375,
+"text": "Harrow Lake froze from the bottom up. So they sent one man down, to find out why."
+},
+{
+"scene": "under",
+"kind": "say",
+"t": 14.391375,
+"end": 16.544458333333335,
+"text": "He knocked on something under the ice."
+},
+{
+"scene": "under",
+"kind": "say",
+"t": 17.994458333333334,
+"end": 19.121833333333335,
+"text": "It knocked back."
+},
+{
+"scene": "walk",
+"kind": "say",
+"t": 20.621833333333335,
+"end": 22.273083333333336,
+"text": "The suit walked home alone."
+},
+{
+"scene": "walk",
+"kind": "say",
+"t": 23.223083333333335,
+"end": 24.56416666666667,
+"text": "Nobody was in it."
+},
+{
+"scene": "foot",
+"kind": "say",
+"t": 25.36416666666667,
+"end": 28.056500000000003,
+"text": "So if you find wet footprints next to your bed..."
+},
+{
+"scene": "over",
+"kind": "say",
+"t": 28.506500000000003,
+"end": 30.273250000000004,
+"text": "He's already found your size."
+},
+{
+"scene": "glass",
+"kind": "say",
+"t": 31.023250000000004,
+"end": 32.717000000000006,
+"text": "And if you knock on the glass..."
+},
+{
+"scene": "glass",
+"kind": "say",
+"t": 33.717000000000006,
+"end": 35.86375,
+"text": "The face inside turns around."
+},
+{
+"scene": "yours",
+"kind": "say",
+"t": 36.813750000000006,
+"end": 37.757916666666674,
+"text": "It's yours."
+},
+{
+"scene": "yours",
+"kind": "say",
+"t": 38.257916666666674,
+"end": 40.17741666666667,
+"text": "And it's knocking from the inside."
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 40.877416666666676,
+"end": 44.01783333333334,
+"text": "Like and subscribe. Or tonight, he knocks for you."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 45.31783333333334,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "rest",
+"t": 45.31783333333334
+}
+]
+}

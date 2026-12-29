@@ -1,0 +1,1 @@
+B="-Ofast -march=native -mprefer-vector-width=256 -shared -fPIC"; rm -f *.gcda; gcc $B -fprofile-generate -o trio.so trio.c -lm && (RWH=1 python3 shoot.py still direct s1:5 s2:26 s3:4 s1:38 p1:8 town:15 outro:8 > /dev/null); gcc $B -fprofile-use -Wno-missing-profile -o trio.so trio.c -lm

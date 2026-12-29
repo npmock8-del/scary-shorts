@@ -1,0 +1,110 @@
+{
+"total": 43.04008333333334,
+"ev": [
+{
+"scene": "hook",
+"kind": "rest",
+"t": 0
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 0.1,
+"end": 1.9657916666666668,
+"text": "Never leave just one light on."
+},
+{
+"scene": "who",
+"kind": "say",
+"t": 2.415791666666667,
+"end": 4.810791666666667,
+"text": "Old Wick lit the lamps in Harrow Lake."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 5.210791666666667,
+"end": 9.200208333333334,
+"text": "The night the town froze, every lamp blew out. Except one."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 9.600208333333335,
+"end": 13.192208333333335,
+"text": "He put that flame in his lantern, and went looking for more."
+},
+{
+"scene": "walk",
+"kind": "say",
+"t": 13.642208333333334,
+"end": 17.787916666666668,
+"text": "Now he walks your street. He leans so far forward, he should fall."
+},
+{
+"scene": "houses",
+"kind": "say",
+"t": 18.33791666666667,
+"end": 21.501125000000002,
+"text": "He takes the light from every house. One by one."
+},
+{
+"scene": "houses",
+"kind": "say",
+"t": 21.951125,
+"end": 25.798708333333334,
+"text": "But the house with only one light? He saves that for last."
+},
+{
+"scene": "window",
+"kind": "say",
+"t": 26.298708333333334,
+"end": 30.45625,
+"text": "So if a lantern stops outside your window, don't look at the flame."
+},
+{
+"scene": "reveal",
+"kind": "sfx",
+"t": 31.10625,
+"name": "hit"
+},
+{
+"scene": "reveal",
+"kind": "say",
+"t": 31.10625,
+"end": 32.382958333333335,
+"text": "It isn't a flame."
+},
+{
+"scene": "reveal",
+"kind": "say",
+"t": 32.93295833333333,
+"end": 37.403666666666666,
+"text": "It's the last person who left one light on. Still looking for the way home."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 38.00366666666667,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 38.00366666666667,
+"end": 42.14008333333334,
+"text": "Like and subscribe. Or tonight, yours is the last light on."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 42.34008333333334,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "rest",
+"t": 42.34008333333334
+}
+]
+}

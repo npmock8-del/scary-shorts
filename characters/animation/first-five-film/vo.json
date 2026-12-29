@@ -1,0 +1,211 @@
+{
+"town": {
+"frames": 1499,
+"ev": [
+{
+"sc": "hook",
+"text": "None of them started out as monsters.",
+"t": 0.5,
+"end": 2.820666666666667
+},
+{
+"sc": "lake",
+"text": "This is Harrow Lake. A small town, at the end of a long road.",
+"t": 3.570666666666667,
+"end": 7.886333333333334
+},
+{
+"sc": "vow",
+"text": "The old families believed the lake was listening. So when they made a promise, they made it out loud, at the edge of the water.",
+"t": 8.336333333333332,
+"end": 16.403791666666663
+},
+{
+"sc": "vow",
+"text": "And in Harrow Lake, a promise is forever.",
+"t": 16.853791666666666,
+"end": 19.49970833333333
+},
+{
+"sc": "freeze",
+"text": "Then came the longest night of the year. The lake froze from the bottom up. And the cold climbed out of it, and walked into town.",
+"t": 20.29970833333333,
+"end": 28.446041666666666
+},
+{
+"sc": "dark",
+"text": "By morning, every house was dark. The people were gone.",
+"t": 28.946041666666666,
+"end": 32.586333333333336
+},
+{
+"sc": "dark",
+"text": "But the lake had kept their promises.",
+"t": 33.18633333333333,
+"end": 35.34833333333333
+},
+{
+"sc": "sign",
+"text": "That is what a monster is, in Harrow Lake. A promise, with nobody left inside it.",
+"t": 36.24833333333333,
+"end": 41.814125
+},
+{
+"sc": "sign",
+"text": "Each one has a rule. Break it, and you become part of the promise.",
+"t": 42.41412499999999,
+"end": 46.56204166666666
+},
+{
+"sc": "sign",
+"text": "These are the first five.",
+"t": 47.16204166666666,
+"end": 48.75491666666666
+}
+]
+},
+"p1": {
+"frames": 517,
+"ev": [
+{
+"sc": "p",
+"text": "First, there was the toymaker. He made a toy for every child in Harrow Lake.",
+"t": 0.6,
+"end": 5.61975
+},
+{
+"sc": "p",
+"text": "When wolves came down to the gate one winter, he built one more. Twelve feet tall. The children waved at it every morning.",
+"t": 6.019749999999999,
+"end": 14.368458333333333
+},
+{
+"sc": "p",
+"text": "They called it their friend.",
+"t": 14.768458333333331,
+"end": 16.30908333333333
+}
+]
+},
+"p2": {
+"frames": 434,
+"ev": [
+{
+"sc": "p",
+"text": "Then, the boy who lived on Church Street. He was small, and quiet, and he loved one game.",
+"t": 0.6,
+"end": 6.60075
+},
+{
+"sc": "p",
+"text": "Nobody could ever find him. After a while, they stopped looking.",
+"t": 7.00075,
+"end": 11.137083333333333
+},
+{
+"sc": "p",
+"text": "He thought that meant he was winning.",
+"t": 11.587083333333332,
+"end": 13.537041666666665
+}
+]
+},
+"p3": {
+"frames": 483,
+"ev": [
+{
+"sc": "p",
+"text": "The lamplighter knew every window in town by name.",
+"t": 0.6,
+"end": 3.8512916666666666
+},
+{
+"sc": "p",
+"text": "Each evening he walked the streets with a flame, so nobody would have to come home in the dark. People left warm bread on the step for him.",
+"t": 4.251291666666667,
+"end": 13.17825
+},
+{
+"sc": "p",
+"text": "They called him Old Wick.",
+"t": 13.57825,
+"end": 15.174958333333334
+}
+]
+},
+"p4": {
+"frames": 447,
+"ev": [
+{
+"sc": "p",
+"text": "Nan made every coat in Harrow Lake. And inside each one, she sewed a name.",
+"t": 0.6,
+"end": 5.723458333333333
+},
+{
+"sc": "p",
+"text": "If a child got lost, somebody would read it, and bring them home.",
+"t": 6.123458333333333,
+"end": 10.157041666666666
+},
+{
+"sc": "p",
+"text": "She used to say, nobody gets lost on my thread.",
+"t": 10.607041666666667,
+"end": 13.988125
+}
+]
+},
+"p5": {
+"frames": 442,
+"ev": [
+{
+"sc": "p",
+"text": "And then there was the captain. When something fell through the ice, he went down for it. Rings. Keys. Once, a dog.",
+"t": 0.6,
+"end": 8.342916666666667
+},
+{
+"sc": "p",
+"text": "Before every dive, he knocked twice on his helmet. It meant, I'm coming back.",
+"t": 8.742916666666666,
+"end": 13.765249999999998
+}
+]
+},
+"outro": {
+"frames": 898,
+"ev": [
+{
+"sc": "five",
+"text": "Five promises. All of them kept.",
+"t": 0.5,
+"end": 2.8272916666666665
+},
+{
+"sc": "field",
+"text": "But there is a field outside of town, with two posts in it. One of them has been empty for a long time.",
+"t": 3.627291666666667,
+"end": 10.532333333333334
+},
+{
+"sc": "field",
+"text": "It's waiting for somebody your size.",
+"t": 11.132333333333333,
+"end": 13.422666666666666
+},
+{
+"sc": "ask",
+"text": "Until then, tell me. Which one would get you first?",
+"t": 14.322666666666667,
+"end": 17.477291666666666
+},
+{
+"sc": "sign",
+"text": "Like and subscribe. Or the next promise you make, the lake will hear it.",
+"t": 18.277291666666667,
+"end": 22.528624999999998
+}
+]
+}
+}

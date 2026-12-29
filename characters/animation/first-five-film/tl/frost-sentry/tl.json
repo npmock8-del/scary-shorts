@@ -1,0 +1,136 @@
+{
+"total": 61.47820833333334,
+"ev": [
+{
+"scene": "hook",
+"kind": "rest",
+"t": 0
+},
+{
+"scene": "hook",
+"kind": "say",
+"t": 0.2,
+"end": 2.0433333333333334,
+"text": "Never thank the Frost Sentry."
+},
+{
+"scene": "march",
+"kind": "say",
+"t": 2.5933333333333337,
+"end": 6.9935,
+"text": "He looks like a hero. Twelve feet tall. Wood, iron, and ice."
+},
+{
+"scene": "sign",
+"kind": "say",
+"t": 7.6935,
+"end": 12.272874999999999,
+"text": "You'll find him in Harrow Lake. A town that froze solid, in one night."
+},
+{
+"scene": "shop",
+"kind": "say",
+"t": 12.872874999999999,
+"end": 19.336041666666667,
+"text": "A toymaker built him, to guard the gate. That last night, he wound the key, and gave one order."
+},
+{
+"scene": "shop",
+"kind": "say",
+"t": 19.686041666666668,
+"end": 22.007625,
+"text": "Nobody leaves, until I get back."
+},
+{
+"scene": "shop",
+"kind": "say",
+"t": 22.607625000000002,
+"end": 24.01529166666667,
+"text": "He never came back."
+},
+{
+"scene": "house",
+"kind": "say",
+"t": 24.81529166666667,
+"end": 30.79991666666667,
+"text": "So the Sentry still marches. Stiff legs. Slow steps. Around one house, every night."
+},
+{
+"scene": "window",
+"kind": "say",
+"t": 31.69991666666667,
+"end": 36.262375000000006,
+"text": "First, you hear the key turning. Then, his shadow crosses your window."
+},
+{
+"scene": "window",
+"kind": "say",
+"t": 36.762375000000006,
+"end": 38.773208333333336,
+"text": "And you think, he's protecting me."
+},
+{
+"scene": "above",
+"kind": "say",
+"t": 39.773208333333336,
+"end": 44.25475,
+"text": "But look at his boot prints. They go around the house. They never walk away."
+},
+{
+"scene": "above",
+"kind": "say",
+"t": 44.75475,
+"end": 46.478833333333334,
+"text": "He isn't keeping something out."
+},
+{
+"scene": "above",
+"kind": "sfx",
+"t": 46.828833333333336,
+"name": "hit"
+},
+{
+"scene": "above",
+"kind": "say",
+"t": 46.828833333333336,
+"end": 48.183125000000004,
+"text": "He's keeping you in."
+},
+{
+"scene": "others",
+"kind": "say",
+"t": 49.183125000000004,
+"end": 55.09704166666667,
+"text": "Open the door to thank him, and he'll step aside. So you can meet the last ones who did."
+},
+{
+"scene": "others",
+"kind": "sfx",
+"t": 55.29704166666667,
+"name": "hit"
+},
+{
+"scene": "others",
+"kind": "rest",
+"t": 55.29704166666667
+},
+{
+"scene": "end",
+"kind": "say",
+"t": 56.79704166666667,
+"end": 60.22820833333334,
+"text": "Like and subscribe. Or tonight, he guards your door."
+},
+{
+"scene": "end",
+"kind": "sfx",
+"t": 60.47820833333334,
+"name": "hit"
+},
+{
+"scene": "end",
+"kind": "rest",
+"t": 60.47820833333334
+}
+]
+}
