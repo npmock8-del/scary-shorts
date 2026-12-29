@@ -25,11 +25,11 @@ def f_sign(t):
     return u,mix((-.2,.75,3.5),(.45,.95,2.9),k),mix((-.1,1.65,-1.),(.35,1.60,-1.),k),50,mix((1.3,1.4,.1),h,sm(.35,.7,k))
 def f_shop(t):
     u=base(4); s=F1.SAY['shop']; a=F1.st['shop']; c1=s[1]['t']-.18; c2=s[2]['t']-.12; tw=min(t,word(s[0],'gave')); key=(math.floor(tw/.55)+sm(0,.32,(tw%.55)))*math.pi/6
-    u.update(au=A(.070,.050,.036),ad=A(.040,.027,.018),fogc=A(.008,.005,.003),fogd=.04,gain=2.7,flame=1.); fl=1+.06*math.sin(t*11)+.04*math.sin(t*19)
+    u.update(au=A(.070,.050,.036),ad=A(.040,.027,.018),fogc=A(.006,.004,.003),fogd=.03,gain=2.7,flame=1.,glow=.0012); fl=1+.06*math.sin(t*11)+.04*math.sin(t*19)
     if t<c1:
-        k=(t-a)/(c1-a); h=sentry(u,t,(-.45,0,-.55),math.pi-.30,None,0.,axe='rest',key=key); u['xst']=1.; u['npe']=1; w=.10*math.sin(t*11.4)*(t<tw+.01); u['pe'][:7]=(.25,.66,.18,0,-2.45+w,1.02,12.4); light(u,0,(1.0,.99,-.5),W*1.7*fl,2); light(u,1,(-1.5,2.4,1.2),W*.55,1); light(u,2,(.6,2.3,1.6),A(1,.8,.6)*.30,0)
+        k=(t-a)/(c1-a); h=sentry(u,t,(-.45,0,-.55),math.pi-.30,None,0.,axe='rest',key=key); u['xst']=1.; u['npe']=1; w=.10*math.sin(t*11.4)*(t<tw+.01); u['pe'][:7]=(.42,.62,.10,0,-1.95+w,1.0,12.4); light(u,0,(1.0,.99,-.5),W*1.7*fl,2); light(u,1,(-1.7,2.7,1.0),W*1.9,1); light(u,2,(.5,2.6,1.7),A(1,.78,.58)*.75,0)
         return u,mix((.95,1.55,2.35),(.62,1.75,1.55),k),mix((-.15,1.60,-.5),(-.25,1.85,-.5),k),50,world(u,A(0,1.1,-.35))
-    g=sm(c2,c2+.5,t); k=(t-c1)/(F1.end['shop']-c1); h=sentry(u,t,(0,0,-1.0),.0,None,.0+1.2*snap(t,c2+.55,10),(.10-.2*sm(c2+.5,c2+.65,t),.18-.10*g,0),key=0.); light(u,0,(1.0,.99,-.5),W*1.5*fl*(1-.93*g),2); light(u,1,(-1.1,.9,1.2),mix(W*.55,COLD*.75,g),1); light(u,2,(.9,3.0,.6),mix(A(1,.8,.6)*.25,COLD*.5,g),0); u['flame']=1-g if g<.95 else 0.
+    g=sm(c2,c2+.5,t); k=(t-c1)/(F1.end['shop']-c1); h=sentry(u,t,(0,0,-1.0),.0,None,.0+1.2*snap(t,c2+.55,10),(.10-.2*sm(c2+.5,c2+.65,t),.18-.10*g,0),key=0.); light(u,0,(1.0,.99,-.5),W*1.5*fl*(1-.93*g),2); light(u,1,(-1.3,1.4,1.3),mix(W*1.5,COLD*1.0,g),1); light(u,2,(.9,3.0,.6),mix(A(1,.8,.6)*.6,COLD*.8,g),0); u['flame']=1-g if g<.95 else 0.
     if t<c2: u['npe']=1; u['pe'][:7]=(-.52,0,.30,0,math.pi-.35,1.,12.4)
     if t>c2: u['snow']=.5; u['au']=A(.040,.052,.080)
     return u,mix((-.55,.62,2.6),(-.42,.55,2.1),k),mix((.02,1.75,-.8),(.0,2.05,-.8),sm(.2,1,k)),52,h
@@ -46,18 +46,18 @@ def f_window(t):
     return u,mix((.55,1.42,1.75),(.12,1.50,.62),sm(0,1,k)),mix((-.05,1.45,-1.6),(.06,1.62,-1.6),k),mix([52],[46],k)[0],mix((-.1,1.3,-.3),h,sm(q,q+.6,t))
 CX,CZ,RR=0.,-1.9,3.15
 def f_above(t):
-    u=base(1); out(u); hit=F1.HITS[0]; a=F1.st['above']; u.update(cot=1.15,cotp=A(CX,0,CZ+1.4),snow=.35,gain=1.75,fogd=.012,wind=.4); u['lit'][3]=1.; m=mk('above',.86); an=-1.35+(m.x(t)-m.x(a))/RR; n=24
+    u=base(1); out(u); hit=F1.HITS[0]; a=F1.st['above']; u.update(cot=1.15,cotp=A(CX,0,CZ+1.4),snow=.35,gain=1.35,fogd=.012,wind=.4); u['lit'][3]=1.; m=mk('above',.86); an=-1.35+(m.x(t)-m.x(a))/RR; n=24
     for i in range(24): b=.9+i*2*math.pi/24; r=RR+(.13 if i%2 else -.13); u['fp'][4*i:4*i+4]=(CX+math.cos(b)*r,CZ+math.sin(b)*r,math.atan2(-math.sin(b),math.cos(b)),.62)
     u['nf']=24; p=A(CX+math.cos(an)*RR,0,CZ+math.sin(an)*RR); yaw=math.atan2(-math.sin(an),math.cos(an))
     if t<hit:
         k=(t-a)/(hit-a); h=sentry(u,t,p,yaw,m,1.,axe='carry',cape=.3); light(u,0,p+A(1.,3.2,.6),COLD*1.6,1); light(u,1,(CX,1.6,CZ+2.0),W*1.4,0); u['mc']=COLD*1.5; u['md']=A(-.55,.62,-.55)
         return u,A(CX+.5,mix([7.2],[10.2],sm(0,.8,k))[0],CZ+2.6),A(CX,0,CZ+.25),46,A(CX,.5,CZ)
-    k=(t-hit)/(F1.end['above']-hit); an=1.25; p=A(CX+math.cos(an)*RR,0,CZ+math.sin(an)*RR); lk=snap(t,hit+.05,10); h=sentry(u,t,p,1.9-1.55*lk,None,1.35,(.0,-.62*lk,.10),axe='rest'); u.update(nf=24,snow=1.,gain=2.0); light(u,0,p+A(1.2,4.0,1.4),COLD*2.0,2); light(u,1,(CX,1.6,CZ+1.7),W*1.8,0); j=.05*pulse(t,hit,9)
+    k=(t-hit)/(F1.end['above']-hit); an=1.25; p=A(CX+math.cos(an)*RR,0,CZ+math.sin(an)*RR); lk=snap(t,hit+.05,10); h=sentry(u,t,p,1.9-1.55*lk,None,1.35,(.0,-.62*lk,.10),axe='rest'); u.update(nf=24,snow=1.,gain=1.65); light(u,0,p+A(1.2,4.0,1.4),COLD*2.0,2); light(u,1,(CX,1.6,CZ+1.7),W*1.8,0); j=.05*pulse(t,hit,9)
     return u,p+A(.95-.25*k,4.6-.25*k,1.55-.2*k)+A(j*math.sin(t*70),j*math.cos(t*60),0),h+A(-.25,-.45,-.1),46,h
 def f_others(t):
-    u=base(1); out(u); a=F1.st['others']; H=F1.HITS[1]; u.update(gate=1.,ice=1.,mv=A(.2,.36,-.9)); s=sm(H-1.05,H+.05,t); k=(t-a)/(F1.end['others']-a); m=March(H-1.05,.55,.9); h=sentry(u,t,(-.05-1.35*s,0,-.35),.10+.25*s,None,1.,(.12*s,.05+.06*math.sin(t*.8),0),axe='rest',cape=.15,R=(.40,.98,.12))
+    u=base(1); out(u); a=F1.st['others']; H=F1.HITS[1]; u.update(gate=1.,ice=1.,mv=A(.2,.36,-.9)); sa=word(F1.SAY['others'][0],'step aside')-.1; s=sm(sa,sa+1.3,t); k=(t-a)/(F1.end['others']-a); m=March(H-1.05,.55,.9); h=sentry(u,t,(-.05-1.35*s,0,-.35),.10+.25*s,None,1.,(.12*s,.05+.06*math.sin(t*.8),0),axe='rest',cape=.15,R=(.40,.98,.12))
     P=[(.55,0,-1.15,.0,-.15,1.,10.4),(1.12,0,-1.35,0,-.35,.72,12.4),(1.62,0,-1.10,0,-.45,.98,11.4),(.05,0,-1.55,0,.05,1.02,12.4)]; u['npe']=4 if t>=H-.02 else 0; u['pe'][:28]=np.ravel(P); light(u,0,(1.4,3.3,1.6),COLD*(1.0+.8*s),2); light(u,1,(.9,1.0,.25),A(.7,.95,1.2)*.42*pulse(t,H,.5)*s,0); light(u,2,(-1.9,2.6,.6),COLD*.8,0); j=.03*pulse(t,H,7)
-    return u,mix((.25,1.05,3.3),(.62,1.20,1.55),sm(H-.6-a,F1.end['others']-a,t-a))+A(j*math.sin(t*70),j*math.cos(t*60),0),mix((-.02,2.0,-.4),(.72,1.28,-1.1),s),50,mix(h,(.8,1.3,-1.1),s)
+    return u,mix(mix((.05,.95,3.5),(.25,1.05,2.75),min(1,(t-a)/(H-.6-a))),(.62,1.20,1.55),sm(H-.6-a,F1.end['others']-a,t-a))+A(j*math.sin(t*70),j*math.cos(t*60),0),mix((-.02,2.0,-.4),(.72,1.28,-1.1),s),50,mix(h,(.8,1.3,-1.1),s)
 def f_end(t):
     u=base(1); out(u); a=F1.st['end']; J=F1.HITS[-1]; k=(t-a)/(J-a); j=max(0,t-J); e=snap(t,J,16,.25); h=sentry(u,t,(0,0,-1.5+.35*k+.42*max(0,min(1.1,e))),0,None,.9+.4*k+.8*(t>J),(.10*math.sin(t*1.1)*(t<J)+.03*math.sin(t*80)*(t>J),.10*k,.16*sm(.3,.7,k)),lean=.10*k,axe='rest'); light(u,0,(1.0,3.2,.8),COLD*1.0,2); light(u,1,(-.8,2.0,.3),COLD*.35,0); u['mask']=.40+.015*math.sin(t*1.7)
     def fx(c,tt):
@@ -90,8 +90,8 @@ def c_who(t):
     u=base(2); stairs(u); a=C1.st['who']; k=(t-a)/(C1.end['who']-a); h=cyc(u,t,WHO,9,hr=(.10*math.sin(t*.9),.10,-.16+.10*math.sin(t*.7)),eye=1.,mouth=.1); light(u,1,h+A(-.7,.1,1.3),A(.8,1.,.96)*.42,1); light(u,2,h+A(.7,.8,-.4),TEAL*.45,0)
     return u,mix((-.42,.62,.95),(-.20,.98,.10),k),mix((.05,1.75,-2.2),(0,2.02,-2.4),k),50,h
 def c_sign(t):
-    u=base(1); out(u); a=C1.st['sign']; k=(t-a)/(C1.end['sign']-a); u.update(town=1.,sign=1.,signp=A(0,0,-.55),signa=.0,num='8',lamps=.25); r=sm(a+.25,a+1.1,t); r2=sm(a+1.0,a+2.4,t); g=lambda s:A(s*(.30+.02*s),1.52+.265*r,-.555+.035)
-    h=kid(u,t,(0,.12+.86*r2-.55*(1-r2),-.98),0,g(1),g(-1),(.0,.22,.20*math.sin(t*.8)*r2),1.*r2,.2,.2,(0,-.4),scl=1.18,dr=(.05,-.62,.62),dl=(-.05,-.62,.62),nr=(0,-.6,-.9),nl=(0,-.6,-.9),gr=.35,gl=.35,bulge=.25,feet=[(.06,.36,.0),(-.06,.36,.0)]); light(u,0,(.9,1.9,.75),W*.42*(1+.06*math.sin(t*12)),2); light(u,1,(-1.0,2.4,-.2),COLD*.6,0)
+    u=base(1); out(u); a=C1.st['sign']; k=(t-a)/(C1.end['sign']-a); u.update(town=1.,sign=1.,signp=A(0,0,-.55),signa=.0,num='8',lamps=.25); r=sm(a+.25,a+1.1,t); rr_=min(1.03,snap(t,a+1.75,9,.4)) if t>a+1.75 else 0.; r2=max(0,min(1,rr_)); g=lambda s:A(s*(.30+.02*s),1.52+.265*r,-.555+.035)
+    h=kid(u,t,(0,.98-2.7*(1-rr_),-.98),0,g(1),g(-1),(.0,.22,.20*math.sin(t*.8)*r2),1.*r2,.2,.2,(0,-.4),scl=1.18,dr=(.05,-.62,.62),dl=(-.05,-.62,.62),nr=(0,-.6,-.9),nl=(0,-.6,-.9),gr=.35,gl=.35,bulge=.25,feet=[(.06,.36,.0),(-.06,.36,.0)]); light(u,0,(.9,1.9,.75),W*.42*(1+.06*math.sin(t*12)),2); light(u,1,(-1.0,2.4,-.2),COLD*.6,0)
     return u,mix((.75,1.05,2.0),(.28,1.42,1.45),k),mix((0,1.42,-.6),(0,1.70,-.7),k),46,mix((0,1.4,-.5),h,.5*r2)
 def c_wait(t):
     u=base(2); a=C1.st['wait']; cg=word(CS['wait'][0],'the cold')-.1; f=sm(cg,cg+1.1,t); stairs(u,1.25,1.); u['ap']=4.5; k=(t-a)/(C1.end['wait']-a); LY=10*SH
@@ -102,7 +102,7 @@ def c_wait(t):
 def c_crawl(t):
     u=base(2); a=C1.st['crawl']; c=CS['crawl'][1]['t']-.45
     if t<c:
-        stairs(u,1.3,1.1); u['cut']=1.; k=(t-a)/(c-a); h=cyc(u,t,FIVE,8,hr=(.55*sm(a+2.2,a+3.,t),.18,0),eye=1.,mouth=.15,look=(.6,0)); light(u,1,(1.9,2.2,-.9),A(.75,1.,.96)*.95,2); light(u,2,h+A(-.3,.9,-.6),TEAL*.5,0); y=u['root'][1]; z=u['root'][2]
+        stairs(u,1.3,1.1); u['cut']=1.; k=(t-a)/(c-a); h=cyc(u,t,FIVE,8,hr=(.55*sm(a+2.2,a+3.,t),.18,0),eye=1.,mouth=.15,look=(.6,0)); y=u['root'][1]; z=u['root'][2]; u['glow']=.0008; light(u,1,(2.6,y+1.5,z+2.0),A(.75,1.,.96)*1.7,2); light(u,2,h+A(-.3,.9,-.6),TEAL*.4,0)
         return u,A(2.55-.35*k,y+.55,z+1.35),A(.0,y+.22,z+.42),48,h
     stairs(u); k=(t-c)/(C1.end['crawl']-c); h=cyc(u,t,SIX,5,hr=(.05*math.sin(t),.16,.14*math.sin(t*.9)),eye=1.1,mouth=.25,look=(0,-.2)); light(u,1,(-.6,1.1,.6),A(.85,1.,.96)*.45,2); light(u,2,h+A(.6,.7,-.4),TEAL*.5,0); l=sm(SIX.p2-.1,SIX.p2+.5,t)
     return u,mix((.62,.62,.62),(.22,.72,.78),k),mix((.30,.55,-.75),h+A(-.05,-.08,0),l),mix([46],[42],l)[0],mix((.33,.60,-.7),h,l)
@@ -148,7 +148,7 @@ def w_houses(t):
     for i in (10,5,9,4,8,3,7,2): u['lit'][i]=1.
     for x,g in zip(HOUSE_OFF,((10,),(5,),(9,),(8,3),(7,2))):
         for i in g: u['lit'][i]=1-sm(x,x+.14,t)
-    s=S3['houses'][1]; last=sm(s['t'],s['t']+.9,t); yaw=math.pi-.25-.75*last; d=A(math.sin(math.pi-.25),0,math.cos(math.pi-.25)); x=T_H.x(t)-T_H.x(a); h=wick(u,t,A(-.35,0,.55)+d*x,yaw,T_H,1.,(-.4*last,-.05,0),bright=1+.5*k,hx=.50); light(u,1,u['root']+A(1.2,2.4,1.2),COLD*.9,0); light(u,2,(2.1,1.3,-4.6),W*1.5,0)
+    s=S3['houses'][1]; last=sm(s['t'],s['t']+.9,t); yaw=math.pi-.25-.75*last; d=A(math.sin(math.pi-.25),0,math.cos(math.pi-.25)); x=T_H.x(t)-T_H.x(a); h=wick(u,t,A(-.35,0,.55)+d*x,yaw,T_H,1.,(-.4*last,-.05,0),bright=1+.5*k,R=(.58,1.02,.34)); light(u,1,u['root']+A(1.2,2.4,1.2),COLD*.9,0); light(u,2,(2.1,1.3,-4.6),W*1.5,0)
     return u,mix((.75,1.35,3.4),(-1.05,1.30,1.0),sm(.1,1,k)),mix((.1,1.30,-2),(1.0,1.20,-3.6),sm(.1,1,k)),54,h
 def w_window(t):
     u=base(0); a=st3['window']; k=(t-a)/(W1.end['window']-a); out_=word(S3['window'][0],'outside'); room(u,1-.55*sm(out_,out_+1.2,t)); x=WIN.x(t)-WIN.x(WIN.stop); y=sm(WIN.stop,WIN.stop+.6,t); h=wick(u,t,(-.45+x if x<0 else -.45,0.10,-2.75),math.pi/2*(1-y)+.35*y,WIN if t<WIN.stop+.3 else None,1.1,(0,0,0),lean=.10,lift=.02+.16*y,scl=1.22,lsz=1.35); light(u,1,(-1.4,2.2,1.),COLD*.18,0); light(u,2,h+A(.4,.2,.5),W*.10*y,0); q=sm(word(S3['window'][0],"don't"),W1.end['window'],t)
@@ -171,14 +171,14 @@ def run(T,pre):
 RD=5.5
 def r1(t):
     u=base(1); out(u); u.update(gate=1.,wind=2.6,mv=A(.02,.30,-.95),fogd=.085); on=sm(3.05,3.20,t); hit=3.1; e=.0+1.35*snap(t,1.35,12)*(t>1.35); g=sm(2.65,hit,t); ax=(A(.36,.02+.30*(sm(2.2,2.7,t)-g),.22),A(.36,1.58+.30*(sm(2.2,2.7,t)-g),.18)); h=sentry(u,t,(0,0,-.7),0,None,e,(.0,.22-.24*sm(1.2,1.7,t),0),axe=ax,R=(.36,.98+.30*(sm(2.2,2.7,t)-g),.20),cape=.55); 
-    u['mc']=COLD*1.5; light(u,0,(1.7,3.4,1.6),COLD*(.08+2.0*on+2.*pulse(t,hit,5)),2); light(u,1,(-1.7,2.4,-.2),COLD*(.25+.9*on),0); light(u,2,(0,2.6,-1.75),COLD*1.2*(1-on*.5),0); q=.05*pulse(t,hit,6); k=sm(0,3.0,t)
+    u['mc']=COLD*1.5; u['exp']=.62+.50*(t>=hit); light(u,0,(1.7,3.4,1.6),COLD*(.08+2.0*on+2.*pulse(t,hit,5)),2); light(u,1,(-1.7,2.4,-.2),COLD*(.25+.9*on),0); light(u,2,(0,2.6,-1.75),COLD*1.2*(1-on*.5),0); q=.05*pulse(t,hit,6); k=sm(0,3.0,t)
     ro=mix((.55,.25,2.1),(.25,1.35,2.6),k) if t<hit else mix((-.95,.38,3.0),(-.80,.45,2.6),(t-hit)/(RD-hit)); ta=mix((0,.45,-.6),(0,2.55,-.6),k) if t<hit else A(.05,1.98,-.6); return pack(u,ro+A(q*math.sin(t*80),q*math.cos(t*70),0),ta,44 if t<hit else 52,t,h)
 def r2(t):
     u=base(2); hit=3.1; op=sm(.35,2.2,t); u.update(sc=2,au=A(.012,.017,.019),ad=A(.006,.009,.010),fogc=A(.004,.011,.012),fogd=.05,door=1.35*op,glow=.007,gain=2.8,ap=5.); light(u,0,(0,3.1,-5.3),TEAL*3.6*op,2); i=t>=hit; dn=2.*sm(1.9,2.9,t); e=1.25*snap(t,hit-.02,16)*(t>hit-.02)
     if not i: h=onstep(u,t,10.,(9.2,0),(9.2,0),(.25*math.sin(t*.5),.05,0),0.,0.,crouch=.25); light(u,2,(.6,3.,-3.3),TEAL*.3*op,0); return pack(u,mix((-.30,.62,1.5),(-.10,.95,.5),sm(0,hit,t)),mix((0,1.75,-2.6),(0,2.15,-2.8),t/hit),46,t,h)
     k=(t-hit)/(RD-hit); h=onstep(u,t,7.,(4.2,0),(4.2,0),(.02*math.sin(t*2),.10,.42*sm(.35,.75,k)),max(0,e),.1+.5*sm(.3,.8,k),(0,-.1)); u['au']=A(.028,.040,.045); light(u,1,h+A(-.55,-.10,.75),A(.85,1.,.96)*.24,1); light(u,2,h+A(.6,.8,-.5),TEAL*.6,0); q=.03*pulse(t,hit,7); return pack(u,h+mix((.10,-.22,1.15),(.04,-.12,.86),k)+A(q*math.sin(t*80),q*math.cos(t*70),0),h+A(0,-.06,0),44,t,h)
 def r3(t):
-    u=base(1); street(u,0.); hit=3.1; u.update(fogd=.08); u['mc']=COLD*.55; u['au']=A(.026,.036,.056); q=.03*pulse(t,hit,7); br=.75+.25*math.sin(t*7)+.6*pulse(t,hit,4)
+    u=base(1); street(u,0.); hit=3.1; u.update(fogd=.08); u['mc']=COLD*.55; u['au']=A(.026,.036,.056); q=.03*pulse(t,hit,7); br=.75+.25*math.sin(t*7)+.6*pulse(t,hit,4); u['exp']=.62 if t<hit else 1.05
     if t<hit: m=Tip(-2.,1.3,.85,stop=2.5); x=m.x(t)-m.x(0); h=wick(u,t,(-.35,0,-6.8+x*1.55),.10,m,.0,(0,.25,0),lean=0,hx=.36,bright=br*.9,lsz=1.35); light(u,2,h+A(.0,1.,-1.2),COLD*.8,0); return pack(u,mix((.55,.45,.6),(.40,.70,.2),t/hit),mix((-.15,1.0,-6),(-.1,1.05,-3.),t/hit),44,t,u['lpos'])
     k=(t-hit)/(RD-hit); h=wick(u,t,(-.30,0,-1.7),.42,None,.4+1.1*sm(.0,.12,k),(-.05,.05-.05*k,.10*k),lean=.12,lift=.00+.14*sm(0,.35,k),hx=.44,mode=1. if k>.42 else 0.,bright=br*1.15,mouth=.1+.4*k,lsz=1.25); u['gaze']=A(.35,1.25,.4); light(u,1,h+A(.35,-.15,.55),W*.17,1); light(u,2,h+A(-.6,.7,-.4),COLD*.7,0); return pack(u,mix((.55,1.02,.15),(.40,1.12,-.08),k)+A(q*math.sin(t*80),q*math.cos(t*70),0),mix(h,u['lpos'],.38),46,t,h)
 # ================================================================ WHO THEY WERE: living portraits that freeze over
@@ -250,3 +250,5 @@ def outro(t):
 SEG={'s1':(run(F1,'f_'),F1.TOT),'s2':(run(C1,'c_'),C1.TOT),'s3':(run(W1,'w_'),W1.TOT),'r1':(r1,RD),'r2':(r2,RD),'r3':(r3,RD),'town':(town,TD),'outro':(outro,OD)}
 for n in range(5): SEG[f'p{n+1}']=portrait(n)
 CUTS={'s1':[F1.st[k] for k in F1.order]+F1.HITS+[F1.SAY['shop'][1]['t']-.18,F1.SAY['shop'][2]['t']-.12],'s2':[C1.st[k] for k in C1.order]+C1.HITS+[CS['crawl'][1]['t']-.45],'s3':[W1.st[k] for k in W1.order]+H3+[S3['sign'][1]['t']-.35]+[b+d for b in BLINKS for d in (0,.17)],'r1':[3.1],'r2':[3.1],'r3':[3.1,3.1+.42*(RD-3.1)],'town':[T_L,T_V,T_V2,T_F,T_F2,T_D,T_D2,T_S,T_S2,T_S3],'outro':[O_F,O_Y,O_A,O_S]}
+
+SKIP={'town':[(0,T_L)],'outro':[(0,O_F),(O_A,O_S)]} # covered by the montage and the five strips

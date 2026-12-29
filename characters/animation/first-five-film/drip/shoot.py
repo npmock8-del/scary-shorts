@@ -102,6 +102,6 @@ if __name__=='__main__':
         for i in range(int(sys.argv[2]),min(int(TOT*FPS),int(sys.argv[4]) if len(sys.argv)>4 else 10**9),int(sys.argv[3])): cv2.imwrite(f'pv/{i:04d}.jpg',cv2.resize(post(i/FPS,*raw(i/FPS)),(384,216),interpolation=3)[...,::-1])
     else:
         sys.path.insert(0,'..'); import tween
-        def meta(t): sc,u,ro,ta,fov,fd,U=shot(t); return ro,ta,fov,fd,U,sc
-        if len(sys.argv)>3: tween.run(lambda t:raw(t+100),lambda t,*r:post(t+100,*r),round(5.5*FPS),FPS,'frv',sys.argv[2],cuts=[3.1],save=lambda t:meta(t+100)); sys.exit()
-        tween.run(raw,post,int(TOT*FPS),FPS,'fr',sys.argv[2],cuts=[st[k] for k in order]+[Z.CUT_S,Z.CUT_U,Z.CUT_Y,Z.J],save=meta)
+        def fix(t,o,m): sc,u,ro,ta,fov,fd,U=shot(t); y=250+int(340*sm(Z.FLIP-.35,Z.FLIP+.12,t)); TX=TX6.copy(); TX[:y]=TX5[:y]; TX[max(0,y-14):y,640:830]*=.25; C.setup(P(u),P(TX),TX.shape[1],TX.shape[0]); C.renderm(P(o),RW,RH,m.ctypes.data_as(ctypes.c_void_p)); return o,ro,ta,fov,fd,U,sc
+        if len(sys.argv)>3: tween.run(lambda t:raw(t+100),lambda t,*r:post(t+100,*r),round(5.5*FPS),FPS,'frv',sys.argv[2],cuts=[3.1],fix=lambda t,o,m:fix(t+100,o,m)); sys.exit()
+        tween.run(raw,post,int(TOT*FPS),FPS,'fr',sys.argv[2],cuts=[st[k] for k in order]+[Z.CUT_S,Z.CUT_U,Z.CUT_Y,Z.J],fix=fix)

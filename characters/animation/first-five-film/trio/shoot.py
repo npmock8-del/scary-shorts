@@ -48,7 +48,7 @@ if __name__=='__main__':
         for a in sys.argv[3:]:
             seg,ti=a.split(':'); t0=time.time(); r=raw(mod.SEG[seg][0],float(ti)); t1=time.time(); cv2.imwrite(f'st/{seg}_{ti}.jpg',post(float(ti),*r)[...,::-1],[1,92]); print(a,round(t1-t0,1),flush=True)
     elif m=='prev':
-        fps,a,n=int(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5])
+        fps,a,n=float(sys.argv[3]),int(sys.argv[4]),int(sys.argv[5])
         for seg in sys.argv[6:]:
             sh,D=mod.SEG[seg]; os.makedirs('pv/'+seg,exist_ok=True)
             for i in range(a,round(D*fps),n):
@@ -57,5 +57,5 @@ if __name__=='__main__':
         sys.path.insert(0,'..'); import tween
         for seg in sys.argv[4:]:
             sh,D=mod.SEG[seg]
-            def meta(t): u,ro,ta,fov,fd,U=sh(t); return ro,ta,fov,fd,U
-            tween.run(lambda t:raw(sh,t),post,round(D*FPS),FPS,'fr/'+seg,sys.argv[3],cuts=mod.CUTS.get(seg,[]),save=meta)
+            def fix(t,o,m): u,ro,ta,fov,fd,U=sh(t); TX=tex(U); C.setup(P(u),P(TX),TX.shape[1],TX.shape[0]); C.renderm(P(o),RW,RH,m.ctypes.data_as(ctypes.c_void_p)); return o,ro,ta,fov,fd,U
+            tween.run(lambda t:raw(sh,t),post,round(D*FPS),FPS,'fr/'+seg,sys.argv[3],cuts=mod.CUTS.get(seg,[]),fix=fix,skip=mod.SKIP.get(seg,[]))
