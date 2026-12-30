@@ -1,0 +1,2 @@
+static V normal(V p,float e){int m;float a=map(v(p.x+e,p.y-e,p.z-e),&m),b=map(v(p.x-e,p.y-e,p.z+e),&m),c=map(v(p.x-e,p.y+e,p.z-e),&m),d=map(v(p.x+e,p.y+e,p.z+e),&m);return nrm(v(a-b-c+d,-a-b+c+d,-a+b-c+d));}
+static float shadow(V p,V l,float mxd,float k){float r=1,t=.012f;for(int i=0;i<44&&t<mxd;i++){int m;float h=map(add(p,mul(l,t)),&m);r=mn(r,k*h/t);if(r<.004f)return 0;t+=cl(h,.007f,.6f);}return r*r*(3-2*r);}
