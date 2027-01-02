@@ -1,0 +1,33 @@
+S = [
+ ("hook","rest",0.1),
+ ("hook","say","There's a coin under your pillow. Don't spend it.",0.45),
+ ("shop","say","It's from Auntie Molar.",0.3),
+ ("shop","say","She ran the coin shop in Harrow Lake, and she never owed anyone money.",0.4),
+ ("sign","say","Then the town froze.",0.45),
+ ("cold","say","And the cold took her smile.",0.55),
+ ("buy","say","So she's buying a new one.",0.3),
+ ("buy","say","One tooth at a time.",0.55),
+ ("walk","say","She comes on tiptoe. Fast, little steps.",0.5),
+ ("walk","say","But if you stir...",0.35),
+ ("walk","sfx","creak"),
+ ("walk","rest",0.75),
+ ("walk","say","She stops.",0.6),
+ ("pay","say","She always pays first. Spend the coin, and the deal is done.",0.5),
+ ("spent","say","I spent mine.",0.7),
+ ("more","say","The next night, I found a second coin.",0.35),
+ ("more","say","Then a third.",0.6),
+ ("count","say","Now count the gaps in her smile.",0.3),
+ ("count","say","One.",0.3),
+ ("count","say","Two.",0.3),
+ ("count","say","Three.",0.5),
+ ("count","say","Three coins. Three gaps. She already paid for mine.",0.6),
+ ("end","sfx","hit"),
+ ("end","say","Like and subscribe. Or tonight, check under your pillow.",0.15),
+ ("end","sfx","hit"),
+ ("end","rest",0.7),
+]
+FLASH_ON, FLASH_GAP = 0.7, 0.5
+VOICE, SPEED = "am_michael", 0.95
+MOOD = {"hook":dict(wind=.3,tension=1.,strings=.7),"shop":dict(wind=.15,tension=.35,strings=.1),"sign":dict(wind=1.6,tension=.8),"cold":dict(wind=1.1,tension=1.,strings=.8),"buy":dict(wind=.2,tension=.9,strings=.6),
+ "walk":dict(wind=.3,tension=.8,strings=.5,heart=.5),"pay":dict(wind=.2,tension=.9,strings=.5),"spent":dict(wind=.1,tension=.7,strings=.3),"more":dict(wind=.2,tension=1.1,strings=.9,heart=.7),
+ "count":dict(wind=.15,tension=1.2,strings=1.3,heart=.9),"end":dict(wind=.3,tension=1.4,strings=1.8,heart=1)}
