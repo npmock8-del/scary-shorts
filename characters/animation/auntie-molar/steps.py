@@ -25,7 +25,7 @@ WALK=Tip(st['walk']-.1,.25,118,st['walk']-.1+.25*(round((STOP-st['walk']+.1)/.25
 NEAR=word(SAY['walk'][0],'fast')-.15
 PUT0=st['buy']+.15; PUTP=.205; PUTS=[PUT0+PUTP*(i+1) for i in range(0,16)]
 SP=word(SAY['spent'][0],'spent'); SPIN=SP+.18
-M1,M2=SAY['more']; T2=word(M1,'second'); T3=word(M2,'third')+.34
+M1,M2=SAY['more']; T2=M1['end']-.04; T3=word(M2,'third')+.34
 CT=SAY['count']; N1=[CT[i]['t']+.05 for i in (1,2,3)]
 EE=SAY['end'][0]; BURST=HITS[1]
 PAYE=SAY['pay'][0]; TAPS=[word(PAYE,'the deal')+.02,word(PAYE,'done')-.05,word(PAYE,'done')+.14]
